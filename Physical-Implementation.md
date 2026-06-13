@@ -10,30 +10,4 @@
 <section class="section">
     <h2>Bill Of Materials (BOM) Sheet</h2>
 
-
-<style>
-.section {
-    margin: 30px 0;
-}
-
-.section h2 {
-    font-size: 28px;
-    color: #222;
-    border-bottom: 2px solid #dcdcdc;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-}
-
-.image-container {
-    text-align: center;
-}
-
-.image-container img {
-    width: 70%;
-    max-width: 800px;
-    border: 1px solid #ccc;
-    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
-    border-radius: 4px;
-}
-</style>
 <img width="1200" height="1600" alt="bom" src="https://github.com/user-attachments/assets/8ef814d2-be80-434a-a5d2-8e0af3f3b844" />
