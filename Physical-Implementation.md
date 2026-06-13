@@ -10,10 +10,6 @@
 <section class="section">
     <h2>Bill Of Materials (BOM) Sheet</h2>
 
-    <div class="image-container">
-        <img src="images/BOM.jpg" alt="Bill of Materials Sheet">
-    </div>
-</section>
 
 <style>
 .section {
@@ -40,3 +36,4 @@
     border-radius: 4px;
 }
 </style>
+<img width="1200" height="1600" alt="bom" src="https://github.com/user-attachments/assets/8ef814d2-be80-434a-a5d2-8e0af3f3b844" />
