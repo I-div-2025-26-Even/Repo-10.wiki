@@ -6,3 +6,37 @@
 
 # Prototype Sprint3
 <img width="1903" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e8cdf76-1ca2-48fb-a4b0-b5141c0e6163" />
+<!-- Bill Of Materials Section -->
+<section class="section">
+    <h2>Bill Of Materials (BOM) Sheet</h2>
+
+    <div class="image-container">
+        <img src="images/BOM.jpg" alt="Bill of Materials Sheet">
+    </div>
+</section>
+
+<style>
+.section {
+    margin: 30px 0;
+}
+
+.section h2 {
+    font-size: 28px;
+    color: #222;
+    border-bottom: 2px solid #dcdcdc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.image-container {
+    text-align: center;
+}
+
+.image-container img {
+    width: 70%;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+    border-radius: 4px;
+}
+</style>
